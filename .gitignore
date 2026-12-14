@@ -1,0 +1,41 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets and per-machine config: never commit
+.env
+*.env
+!*.env.example
+site.env
+Constants.Secrets.cs
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.cer
+pki/
+id_rsa*
+id_ed25519*
+*.secret*
+secrets/
+
+# Traffic captures, logs and dumps (may hold tokens, hosts, account names)
+*.pcap
+*.pcapng
+*.saz
+*.har
+*.etl
+*.log
+*.dmp
+
+# Hosts-file copies and local backups
+hosts
+hosts.*
+*.reg
+*.bak
+
+# Microsoft binaries (not ours to redistribute)
+zune/zune-server/ppcrlconfig-source.bin
+*.dll
+*.exe
